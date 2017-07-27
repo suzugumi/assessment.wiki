@@ -15,4 +15,4 @@ Chrome でしか動作しません。
 
 ### 診断結果
 [診断一覧はこちら](Results)
-  [N予備](https://www.nnn.ed.nico/contents/guides/1481)
+<br>[N予備](https://www.nnn.ed.nico/contents/guides/1481)
